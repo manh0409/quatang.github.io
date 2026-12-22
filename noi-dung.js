@@ -18,25 +18,26 @@ window.NOI_DUNG = {
   chuLon: "Merry Christmas",
 
   // Người nhận
-  guiToi: "GỬI: người thương của tôi",
+  guiToi: "GỬI: người bạn của tôi",
 
   // Tiêu đề lời chúc
   tieuDe: "Giáng Sinh An Lành!",
 
   // Lời chúc: mỗi dòng là một câu. Muốn thêm dòng thì chép thêm một dòng giống vậy.
   loiChuc: [
-    "Mong mùa đông này, yêu thương và may mắn luôn bên bạn,",
-    "dù tương lai có ra sao, chỉ cần bình an là đủ.",
-    "Chúc bạn luôn mỉm cười, một mùa đông thật ấm áp.",
+    "Chúc bạn một mùa Giáng Sinh thật ấm áp và trần đầy yêu thương 🎅🎁!",
+    "Mong rằng mọi sự mệt mỏi,buồn phiền của năm cũ sẽ tan biến hết trong đêm Noel này.",
+    "Chúc bạn và gia dình luôn mạnh khoẻ,bình an,hạnh phúc bên nhau.",
+    "Hy vọng tất cả những điều tốt đẹp nhất sẽ đến với bạn,luôn có niềm vui,may mắn trên mỗi bước đường bạn đi.",
+    "Hãy giữ nụ cười thật tươi và đón chờ những điều tuyệt vời sắp tới nha bạn!",
+    "Mery Christmas!!! 🎉🎈✨",
   ],
 
   // Câu chúc hiện ra mỗi lần bấm vào hộp quà dưới gốc cây
   chucKhiMoQua: [
-    "Chúc bạn một mùa Giáng Sinh thật ấm áp bên người thương ✨",
+    "Chúc bạn một mùa Giáng Sinh thật ấm áp bên người thân ✨",
     "Mong mọi điều ước của bạn sẽ thành hiện thực 🎄",
     "Bình an và hạnh phúc luôn ở bên bạn 💖",
-    "Năm mới an khang, vạn sự như ý ❄️",
-    "Cảm ơn vì đã ở bên nhau trong mùa đông này 🎁",
   ],
 
 };
